@@ -1,0 +1,9 @@
+# Derleme ciktilari
+*.exe
+out/
+bin/
+obj/
+*.pdb
+# Yerel veri ve gunlukler
+*.log
+ayrinti.txt

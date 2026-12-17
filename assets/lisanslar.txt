@@ -1,0 +1,42 @@
+Panelix 1.0.0 - üçüncü taraf bileşenler ve lisansları
+
+Panelix'in kendisi: GPL-3.0-or-later (https://www.gnu.org/licenses/gpl-3.0.html)
+
+Panelix tek bir exe olarak dağıtılır. Aşağıdaki kütüphaneler değiştirilmeden exe'nin içine gömülüdür.
+
+Ekran protokolü (5" Rev C seri ekran)
+  turing-smart-screen-python (Matthieu Houdebine ve katkıcılar) temel alınarak yazıldı
+  Lisans: GNU General Public License v3.0
+  Kaynak: https://github.com/mathoudebine/turing-smart-screen-python
+
+LibreHardwareMonitorLib 0.9.6
+  LibreHardwareMonitor katkıcıları
+  Lisans: Mozilla Public License 2.0 (MPL-2.0)
+  Kaynak: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+
+RAMSPDToolkit-NDD 1.4.2, DiskInfoToolkit 1.1.2, BlackSharp.Core 1.0.7
+  Florian K. (Blacktempel)
+  Lisans: Mozilla Public License 2.0 (MPL-2.0)
+  Kaynak: https://github.com/Blacktempel
+
+HidSharp 2.6.4
+  Copyright (c) 2010-2025 James F. Bellinger
+  Lisans: Apache License 2.0
+  Kaynak: http://software.seekye.com/hidsharp
+
+System.Buffers 4.6.1, System.Memory 4.6.3, System.Numerics.Vectors 4.6.1,
+System.Runtime.CompilerServices.Unsafe 6.1.2
+  (c) Microsoft Corporation
+  Lisans: MIT
+  Kaynak: https://github.com/dotnet/maintenance-packages
+
+MPL-2.0 kapsamındaki dosyaların kaynak kodu yukarıdaki adreslerde bulunur; Panelix bu dosyaları değiştirmez.
+Lisans metinleri:
+  MPL-2.0: https://www.mozilla.org/MPL/2.0/
+  Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0
+  MIT: https://opensource.org/licenses/MIT
+
+Kullanılan çevrim içi hizmetler (yalnızca Ayarlar'da "İnternet özellikleri" açıkken ve tema kullanıyorsa):
+  Hava durumu: open-meteo.com (CC BY 4.0 veri)
+  Albüm kapakları: Apple iTunes arama (sanatçı ve şarkı adı gönderilir)
+  PawnIO sürücüsü: github.com/namazso (kurulum dosyası yalnızca kullanıcı isteyince indirilir)
